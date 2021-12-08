@@ -30,7 +30,7 @@ Wakefield, J. (2021). Nearly a third of waking hours spent on TV and streaming, 
 
 Wallach, O. (2021). Which Streaming Service Has the Most Subscriptions? Visual Capitalist. https://www.visualcapitalist.com/which-streaming-service-has-the-most-subscriptions/.
 
-Webb. (2021).The best streaming services you can sign up for in 2021. Business Insider. Retrieved from https:/www.businessinsider.com/best-streaming-service
+Webb. (2021). The best streaming services you can sign up for in 2021. Business Insider. Retrieved from https:/www.businessinsider.com/best-streaming-service
 
 What are streaming platforms? ENDAVO. (n.d.). Retrieved from https://www.endavomedia.com/streaming-platforms-a-complete-guide/
 What is a CDN? How does a CDN work? Imperva. (2020, March 23). Retrieved December 7, 2021, from https://www.imperva.com/learn/performance/what-is-cdn-how-it-works/
