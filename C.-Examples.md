@@ -1,4 +1,4 @@
-### ## Examples of Streaming Services
+### Examples of Streaming Services
 **— Fanio, A.**
 
 Here are some well-known examples of streaming services:
