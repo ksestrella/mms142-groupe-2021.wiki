@@ -1,9 +1,11 @@
-### How does Streaming services disrupt the current market of streaming and video sharing services?
+### How do streaming services disrupt the current market of streaming and video sharing services?
 **— Fulgueras, B. & Gallardo, C.**
 
 One of the conveniences that streaming services provide is their attainability - there is no need for consumers to venture outside. With people staying indoors during the pandemic, the streaming service industry has been flourishing ever since. There are three implications of this paradigm shift: the shift in the distribution pattern of movies and entertainment, its effects on the cinema industry, and lastly, the implication to consumers behavior. 
 
-# Effects in the Consumption Pattern: The implications of convenient access to consumers behavior and reception - Bea Fulgueras
+### Effects in the Consumption Pattern
+**The Implications of Convenient Access to Consumers Behavior and Reception**
+**— Fulgueras, B.**
 
 Statistics on number of users (this link will be helpful: Which Streaming Service Has The Most Subscriptions? (visualcapitalist.com))
 Increase in consumption - Number of hours spent viewing
@@ -15,7 +17,9 @@ Streaming companies have changed the way people watch television nowadays. Accor
 
 The increase in the number of subscriptions for the video streaming companies and the increased viewing time of consumers in streaming services can be attributed to the convenience it brought to the consumers. In the past, people had to buy DVDs or VCD so that they could watch their preferred movie anytime. In this case, consumers are concerned with ownership. Today, people can subscribe to their preferred video streaming company and watch any movie or video anytime. They can also access or watch their preferred video anywhere since it is accessible on mobile devices. The video consumption of people is more personal and safe. They would not need to go out to watch their favorite shows or movies. 
 
-# Effects in the Distribution Pattern: From Cinema distribution to Giant streaming companies and their distribution rights - Christine Joyce Gallardo
+### Effects in the Distribution Pattern:
+**From Cinema Distribution to Giant Streaming Companies and Their Distribution Rights**
+**— Gallardo, C.**
 
 In retrospect, streaming services disrupt traditional media distribution, particularly the field of the movie industry. Initially, movie producers would distribute their creations to several movie theaters for consumers. The consumers are used to going to movie theaters, paying ticket admissions, and watching movies. However, in the case of streaming services, consumers can get direct access to a movie or show by subscribing to a streaming service and paying monthly fees. Because production companies are beginning to partner with various streaming platforms to get their work directly to viewers, this process puts the cinema and movie theater sector in peril.
 
