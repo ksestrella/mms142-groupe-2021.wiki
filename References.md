@@ -42,3 +42,5 @@ Whitten, S. (2020, October 12). TECH Disney says its ‘primary focus’ for ent
 
 ### Image Sources
 Exploring Traditional Hollywood Windowing System [img] from https://www2.deloitte.com/content/dam/insights/us/articles/6961_dmt-future-of-movies/figures/6961_Figure3.jpg
+
+Streaming Service Wars [img] from https://static0.cbrimages.com/wordpress/wp-content/uploads/2020/05/streaming-wars.jpg
