@@ -1,1 +1,11 @@
-Content
+###  What is Disruptive Technology?
+**— Estrella, K.**
+
+
+According to Christensen (2014), disruptive technology, also known as disruptive innovation, is an innovation that contributes to creating a new market and value network. Eventually, this innovation will disrupt the current and existing market and value network. Moreover, Smith (2020) stated that disruptive technology drastically transforms how customers, industries, or businesses work. It is a system that sweeps away old technical habits and design because it offers distinguishably superior characteristics.
+ 
+There are two types of disruptive technology – new-market disruptions and low-end disruptions. New-market disruptive products are inventions made affordable to own and easier to use, allowing a whole new group of individuals to start owning and utilizing the product (Christensen, 2014). The first users of this disruptive technology are new customers who have never purchased or used the previous generation of products and services. The personal computer and Sony’s first battery-powered transistor pocket radio are two examples of new-market disruptors.
+ 
+On the other hand, low-end disruptive products are inventions that take root at the bottom of the original or mainstream value network (Christensen, 2014). This disruptive technology does not generate new markets; instead, it is a low-cost business model that expands by taking out the least appealing customers of established enterprises. Steel minimills, discount retailing, and the Korean automaker’s entry into the North American market are all examples of low-end disruptors.
+ 
+Although the meaning of the term ‘disruptive’ may appear negative, this form of innovation plays a significant role in the world’s technological development. Disruptive technology has the capability to be a tremendously positive force in the world. Its products have demonstrated that disruptive principles can be useful in various domains involving healthcare, education, and economic growth (Clayton Christensen Institute, n.d.).
