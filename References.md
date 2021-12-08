@@ -1,3 +1,4 @@
+### Works Cited
 Arkenberg, C., Cutbill, D., Loucks, J., & Westcott, K. (2020, December 10). Digital media trends | The future of movies. Deloitte Insights. Retrieved November 24, 2021, from https://www2.deloitte.com/us/en/insights/industry/technology/future-of-the-movie-industry.html.
 
 Berkeley Economic Review. (2019, October 21). The Economics Driving the Streaming Industry. Berkeley Economic Review. Retrieved November 24, 2021, from https://econreview.berkeley.edu/the-economics-driving-the-streaming-industry/.
@@ -38,3 +39,6 @@ What is a CDN? How does a CDN work? Imperva. (2020, March 23). Retrieved Decembe
 What is streaming? Cloudflare. (n.d.). Retrieved from https://www.cloudflare.com/learning/video/what-is-streaming/.
 
 Whitten, S. (2020, October 12). TECH Disney says its ‘primary focus’ for entertainment is streaming — announces a major reorg. CNBC. Retrieved from https://www.cnbc.com/2020/10/12/disney-reorganizes-to-focus-on-streaming-direct-to-consumer.html
+
+### Image Sources
+Exploring Traditional Hollywood Windowing System [img] from https://www2.deloitte.com/content/dam/insights/us/articles/6961_dmt-future-of-movies/figures/6961_Figure3.jpg
