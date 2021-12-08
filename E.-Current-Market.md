@@ -17,7 +17,7 @@ Streaming companies have changed the way people watch television nowadays. Accor
 
 The increase in the number of subscriptions for the video streaming companies and the increased viewing time of consumers in streaming services can be attributed to the convenience it brought to the consumers. In the past, people had to buy DVDs or VCD so that they could watch their preferred movie anytime. In this case, consumers are concerned with ownership. Today, people can subscribe to their preferred video streaming company and watch any movie or video anytime. They can also access or watch their preferred video anywhere since it is accessible on mobile devices. The video consumption of people is more personal and safe. They would not need to go out to watch their favorite shows or movies. 
 
-### Effects in the Distribution Pattern:
+### Effects in the Distribution Pattern
 **From Cinema Distribution to Giant Streaming Companies and Their Distribution Rights**
 **— Gallardo, C.**
 
