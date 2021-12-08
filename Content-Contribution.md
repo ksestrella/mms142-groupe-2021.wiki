@@ -63,7 +63,7 @@ How does Streaming services disrupt the current market of streaming and video sh
 
 One of the conveniences that streaming services provide is their attainability - there is no need for consumers to venture outside. With people staying indoors during the pandemic, the streaming service industry has been flourishing ever since. There are three implications of this paradigm shift: the shift in the distribution pattern of movies and entertainment, its effects on the cinema industry, and lastly, the implication to consumers behavior. 
 
-# Effects in the Consumption Pattern: The implications of convenient access to consumers behavior and reception - @Bea Fulgueras
+# Effects in the Consumption Pattern: The implications of convenient access to consumers behavior and reception - Bea Fulgueras
 
 Statistics on number of users (this link will be helpful: Which Streaming Service Has The Most Subscriptions? (visualcapitalist.com))
 Increase in consumption - Number of hours spent viewing
