@@ -138,3 +138,8 @@ Whitten, S. (2020, October 12). TECH Disney says its ‘primary focus’ for ent
 
 Webb. (2021).The best streaming services you can sign up for in 2021. .https:/www.businessinsider.com/best-streaming-service
 
+
+
+# Image Sources:
+
+Exploring Traditional Hollywood Windowing System [img] from https://www2.deloitte.com/content/dam/insights/us/articles/6961_dmt-future-of-movies/figures/6961_Figure3.jpg
