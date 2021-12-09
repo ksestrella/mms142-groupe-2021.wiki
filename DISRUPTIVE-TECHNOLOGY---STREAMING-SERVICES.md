@@ -1,0 +1,1 @@
+This GitHub page is a report about  Disruptive Technologies, particularly "Streaming Services". The report includes its examples, mechanism, analytics, etc.
