@@ -7,10 +7,6 @@ One of the conveniences that streaming services provide is their attainability -
 **The Implications of Convenient Access to Consumers Behavior and Reception**
 **— Fulgueras, B.**
 
-Statistics on number of users (this link will be helpful: Which Streaming Service Has The Most Subscriptions? (visualcapitalist.com))
-Increase in consumption - Number of hours spent viewing
-Why consumers prefer streaming services than traditional cinema - Safety and unlimited access anytime, anywhere
-
 Over the past years, millions of people have embraced digital streaming services. Today, six video streaming companies have more than 90 million subscribers and about 11 other companies with at least 8 million subscribers. The biggest of them includes Netflix and Amazon Prime Video, with more than 204 million and 150 million subscribers, respectively. Disney+ was only launched in November 2019, and the company predicted that it would have more than 85 million subscribers by 2024. Today, it already has 95 million subscribers. The massive growth of subscribers for digital streaming companies can be attributed to the unexpected Covid-19 pandemic (Wallach, 2021). 
 
 Streaming companies have changed the way people watch television nowadays. According to Nielsen, a market research firm, the average viewing time of people on streaming videos increased by about 75% from 2019 to 2020. In the UK, the average daily viewing time of adults in watching movies or television series from streaming companies is about 5 hours and 40 minutes. It is higher by 47 minutes before the pandemic time. In addition, 80% of the households in the UK are connected to the internet (Wakefield, 2021). In the United States, 26% of the time spent on watching television is accounted for by video streaming companies such as Netflix, Amazon Prime Video, and Disney+ (Bursztynsky, 2021). 
@@ -25,10 +21,9 @@ In retrospect, streaming services disrupt traditional media distribution, partic
 
 According to Arkenberg et al., movie studios rely on a movie's box office success in theaters before negotiating distribution fees with streaming platforms; the higher the gross, the higher the bid streaming platforms would offer (2020). Furthermore, they stated that production companies receive 45% on average revenue for theatrical releases; cinema distribution is the primary profit-generating viewing option for movies.  The image below is the traditional duration and process of movie distribution from Deloitte Insights.
 
-Illustration 1. The traditional Hollywood windowing system.
+<p align="center">Illustration 1. The traditional Hollywood windowing system.</p>
 
-
-Image source: https://www2.deloitte.com/us/en/insights/industry/technology/future-of-the-movie-industry.html
+<p align="center">Image source: https://www2.deloitte.com/us/en/insights/industry/technology/future-of-the-movie-industry.html</p>
 
 It can be seen from the illustration that theater viewing lasts for a couple of months before a movie can be on streaming platforms; this method ensures that they are exclusively for cinemas distribution. However, this was the pre-pandemic situation. 
 
