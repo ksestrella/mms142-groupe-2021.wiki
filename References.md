@@ -44,6 +44,34 @@ _What is streaming?_ Cloudflare. (n.d.). Retrieved from https://www.cloudflare.c
 Whitten, S. (2020, October 12). _TECH Disney says its ‘primary focus’ for entertainment is streaming — announces a major reorg._ CNBC. Retrieved from https://www.cnbc.com/2020/10/12/disney-reorganizes-to-focus-on-streaming-direct-to-consumer.html
 
 ### Image Sources
-Exploring Traditional Hollywood Windowing System [img] from https://www2.deloitte.com/content/dam/insights/us/articles/6961_dmt-future-of-movies/figures/6961_Figure3.jpg
+Amazon Prime. PrimeVideo. [IMG]. https://www.primevideo.com/help/ref=atv_ftr_hp?language=fil_PH
 
-Streaming Service Wars [img] from https://www.screengeek.net/wp-content/uploads/2019/02/Streaming-War-Logo-2.png
+Crunchy Roll. Knowyourmeme. [IMG]. https://knowyourmeme.com/memes/sites/crunchyroll
+
+Disney Plus. Comicbook. [IMG]. https://comicbook.com/movies/news/disney-plus-streaming-service-new-logo/
+
+ESPN Plus. ESPN, [IMG]. https://plus.espn.com/ufc/ppv
+
+Exploring Traditional Hollywood Windowing System. Deloitte. [IMG]. https://www2.deloitte.com/content/dam/insights/us/articles/6961_dmt-future-of-movies/figures/6961_Figure3.jpg
+
+HBO Max. Polygon. [IMG]. https://www.polygon.com/2020/5/27/21266205/hbo-max-pricing-devices-launch-date-free-upgrade-shows
+
+Hulu. PCMAG. [IMG]. https://www.pcmag.com/reviews/hulu
+
+Movie Night. Storyset. https://storyset.com/people
+
+Movie Night_2. Storyset. https://storyset.com/people
+
+Netflix. PCMAG. [IMG]. https://sea.pcmag.com/product-guides/19719/netflix
+
+Peacock. NewsCastStudio. [IMG].https://www.newscaststudio.com/2019/09/17/nbc-peacock-name-logo/
+
+Silver Ipad on Silver Macbook. Pexel. [IMG]. https://www.pexels.com/photo/app-entertainment-ipad-mockup-265685/
+
+Sling. CordCutterNews. [IMG]. https://www.cordcuttersnews.com/sling-tv-will-be-rolling-out-a-new-look-on-amazon-fire-tvs/
+
+Streaming Service Wars. ScreenGeek. [IMG]. https://www.screengeek.net/wp-content/uploads/2019/02/Streaming-War-Logo-2.png
+
+Viu. HelloKpop. [IMG]. https://www.hellokpop.com/kdrama/viu-strengthens-catalogue-with-a-roster-of-new-titles-including-a-k-drama-viu-original/
+
+What is buffering, anyway? Avast. [IMG]. https://www.avast.com/c-how-to-stop-buffering
